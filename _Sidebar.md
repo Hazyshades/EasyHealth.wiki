@@ -2,8 +2,8 @@
 ### Biomarkers
 
 - [Home](Home)
-- [Architecture](Biomarker-Architecture)
-- [Definition catalog](Biomarker-Catalog)
-- [Alias reference](Biomarker-Aliases)
-- [Corpus evidence](Biomarker-Corpus-Evidence)
+- [Biomarker-Architecture](./Biomarker-Architecture)
+- [Biomarker-Catalog](./Biomarker-Catalog)
+- [Biomarker-Aliases](./Biomarker-Aliases)
+- [Biomarker-Corpus-Evidence](./Biomarker-Corpus-Evidence)
 - [Registry v1 legacy](Registry-v1-Legacy)
