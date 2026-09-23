@@ -41,7 +41,7 @@ After admission, `projectHealthProfileAssessmentRead` owns persisted-versus-fall
 
 The Biomarkers page renders this DTO and does not calculate statistics, reconvert values, merge series, or accept client observations. Statistics are minimum, maximum, latest, and point count. Direction is numeric only: `increasing`, `decreasing`, `stable`, or `not_available`. Incompatible definition, specimen, modifier, method, scale, and unit identities remain separate and appear in the `incompatibilities` warning collection with affected series.
 
-Report creation may include `biomarker_dynamics_period`. The server resolves an exact `report_immutable` document scope, persists the frozen DTO with schema version, direction-policy version, period, document IDs, generation metadata, and a server-authenticated integrity tag, and the report read resolver rejects missing or tampered metadata. EH-153 export consumption is not implemented by EH-149; future export must read this persisted extension rather than query observations.
+Report creation may include `biomarker_dynamics_period`. The server resolves an exact `report_immutable` document scope, persists the frozen DTO with schema version, direction-policy version, period, document IDs, generation metadata, and a server-authenticated integrity tag with a key ID. During key rotation, retain the previous key ID and secret until all older frozen bindings are outside the read window. The report read resolver rejects missing or tampered metadata. EH-153 export consumption is not implemented by EH-149; future export must read this persisted extension rather than query observations.
 
 ## Unknown labels and controlled reprocessing
 
